@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Информация об авторе, дисциплине и преподавателях.">
+  <title>Dota Vault — об авторе</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/profile.js" defer></script>
+</head>
+<body data-page="education">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Dota Vault — на главную"><span>DOTA</span> VAULT</a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="index.html" data-nav="home">Главная</a>
+        <a href="items.html" data-nav="items">Предметы</a>
+        <a href="roles.html" data-nav="roles">Роли</a>
+        <a href="education.html" data-nav="education">Об авторе</a>
+        <a href="feedback.html" data-nav="feedback">Разбор матча</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="page-hero">
+      <div class="container narrow">
+        <p class="eyebrow">Автор и обучение</p>
+        <h1>Кто собрал Dota Vault</h1>
+        <p class="lead">Информация о студенте, образовательной программе и представителях программы загружается из отдельного файла.</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <nav class="in-page-nav" aria-label="Навигация по странице">
+        <a href="#program">Программа</a>
+        <a href="#student">Студент</a>
+        <a href="#team">Руководитель и менеджер</a>
+        <a href="#top">К началу</a>
+      </nav>
+
+      <section class="content-section" id="program">
+        <div class="section-heading"><p class="eyebrow">Образовательная программа</p><h2 id="program-title"></h2></div>
+        <div class="program-panel">
+          <p id="program-description"></p>
+          <div class="detail-list" id="program-details"></div>
+          <a class="button button-primary" id="program-link" href="#" target="_blank" rel="noopener">Сайт программы</a>
+        </div>
+        <a class="back-top" href="#top">К началу страницы</a>
+      </section>
+
+      <section class="content-section section-surface" id="student">
+        <div class="section-heading"><p class="eyebrow">Автор работы</p><h2>Студент</h2></div>
+        <div class="person-list" id="student-card"></div>
+        <a class="back-top" href="#top">К началу страницы</a>
+      </section>
+
+      <section class="content-section" id="team">
+        <div class="section-heading"><p class="eyebrow">Команда программы</p><h2>Руководитель и менеджер</h2></div>
+        <div class="person-list" id="staff-cards"></div>
+        <a class="back-top" href="#top">К началу страницы</a>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><span>Dota Vault</span><span>Предметы, роли и разборы матчей</span></div></footer>
+</body>
+</html>
