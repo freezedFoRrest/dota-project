@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Daedalus",
+    "category": "carry",
+    "image": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/greater_crit.png",
+    "summary": "Чистый выбор для героя, которому нужно резко поднять физический урон.",
+    "use": "Сильнее всего раскрывается на керри с высокой скоростью атаки и хорошей базовой атакой."
+  },
+  {
+    "name": "Divine Rapier",
+    "category": "carry",
+    "image": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/rapier.png",
+    "summary": "Огромный урон ценой огромного риска: после смерти предмет может забрать соперник.",
+    "use": "Покупка для решающей драки, защиты трона или попытки перевернуть почти проигранный матч."
+  },
+  {
+    "name": "Butterfly",
+    "category": "carry",
+    "image": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/butterfly.png",
+    "summary": "Сочетает ловкость, скорость атаки и уклонение от обычных атак.",
+    "use": "Подходит ловкачам против состава, который сильно зависит от физического урона."
+  },
+  {
+    "name": "Black King Bar",
+    "category": "defense",
+    "image": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/black_king_bar.png",
+    "summary": "Даёт несколько секунд свободы от большинства заклинаний и контроля.",
+    "use": "Нажимается до опасного оглушения, а не после него. Хороший тайминг BKB часто решает драку."
+  },
+  {
+    "name": "Heart of Tarrasque",
+    "category": "defense",
+    "image": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/heart.png",
+    "summary": "Большой запас здоровья и быстрое восстановление вне активной драки.",
+    "use": "Полезно фронтлейнеру, который должен пережить первый удар и вернуться к давлению."
+  },
+  {
+    "name": "Satanic",
+    "category": "defense",
+    "image": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/satanic.png",
+    "summary": "Позволяет за короткое время восстановить здоровье мощными обычными атаками.",
+    "use": "Лучше активировать, когда герой может свободно бить цель и не находится под контролем."
+  },
+  {
+    "name": "Scythe of Vyse",
+    "category": "utility",
+    "image": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/sheepstick.png",
+    "summary": "Надёжное точечное превращение против мобильного или опасного героя.",
+    "use": "Помогает поймать цель до нажатия защитных способностей и быстро выиграть драку пять на четыре."
+  },
+  {
+    "name": "Refresher Orb",
+    "category": "utility",
+    "image": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/refresher.png",
+    "summary": "Сбрасывает перезарядки способностей и предметов для второй волны прокаста.",
+    "use": "Требует большого запаса маны и точного понимания, какие две способности окупят дорогой слот."
+  },
+  {
+    "name": "Bloodthorn",
+    "category": "utility",
+    "image": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/items/bloodthorn.png",
+    "summary": "Выключает способности цели и помогает сфокусировать её обычными атаками.",
+    "use": "Особенно полезен против героев, которые спасаются мобильностью или мгновенной защитой."
+  }
+]
